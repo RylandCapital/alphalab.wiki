@@ -49,7 +49,7 @@ Can query the Mint contract to get a list of open positions.
     minCollateralRatio
   }
 }
-```json
+```
 * Liquidations 
     * Unclear if this is passed or present liquidations. Leanings towards past liquidations
 ```
